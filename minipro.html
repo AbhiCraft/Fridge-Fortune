@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fridge Fortune</title>
+<link rel="stylesheet" href="minipro.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+<header>
+<h1>Fridge Fortune</h1>
+<p class="tagline">Unlock the culinary magic hidden in your fridge.</p>
+</header>
+
+<main>
+<section class="input-section">
+<h2>How are you feeling today?</h2>
+<div class="mood-selector">
+<input type="radio" id="happy" name="mood" value="happy" checked>
+<label for="happy">😄 Happy</label>
+
+<input type="radio" id="sad" name="mood" value="sad">
+<label for="sad">😢 Sad</label>
+
+<input type="radio" id="hungry" name="mood" value="hungry">
+<label for="hungry">🍔 Hungry</label>
+
+<input type="radio" id="tired" name="mood" value="tired">
+<label for="tired">😴 Tired</label>
+
+<input type="radio" id="romantic" name="mood" value="romantic">
+<label for="romantic">❤ Romantic</label>
+
+<input type="radio" id="energetic" name="mood" value="energetic">
+<label for="energetic">⚡ Energetic</label>
+</div>
+
+<h2>What's in your fridge?</h2>
+<textarea id="ingredients-input" placeholder="e.g., eggs, cheese, tomato, chicken..."></textarea>
+
+<button id="find-fortune-btn">Reveal My Fortune</button>
+</section>
+
+<section id="result-section" class="hidden">
+<h2>Your Culinary Fortune is...</h2>
+<div id="recipe-card">
+<img id="recipe-image" src="" alt="Food Image">
+<h3 id="recipe-name"></h3>
+<div class="recipe-details">
+<h4>Ingredients Needed:</h4>
+<p id="recipe-ingredients"></p>
+<h4>Instructions:</h4>
+<p id="recipe-instructions"></p>
+</div>
+</div>
+<div id="no-result-card" class="hidden">
+<h3>The culinary spirits are quiet...</h3>
+<p>We couldn't find a match for your mood and ingredients. Try adding more items or changing your mood!</p>
+</div>
+</section>
+</main>
+
+<footer>
+<p>Crafted with magic by a foodie.</p>
+<h1 id="hidden">created By Abhishek Sharma</h1>
+</footer>
+</div>
+
+
+
+<script src="minipro.js"></script>
+</body>
+</html>
